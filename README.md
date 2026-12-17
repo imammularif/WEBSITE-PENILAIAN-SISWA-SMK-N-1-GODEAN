@@ -281,7 +281,7 @@ Sebelum menggunakan atau mendistribusikan source code, pastikan file kredensial,
 
 ---
 
-**Proyek Kerja Praktik — Sistem Informasi Penilaian Siswa**
+**Proyek Kerja Praktik - Sistem Informasi Penilaian Siswa**
 
 Universitas Teknologi Yogyakarta  
 SMK Negeri 1 Godean
