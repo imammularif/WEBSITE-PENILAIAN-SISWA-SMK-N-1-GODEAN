@@ -1,5 +1,9 @@
 # Sistem Informasi Penilaian Siswa
 
+<p align="center">
+  <img src="img/cover-sistem-penilaian.png" width="100%" alt="Sistem Informasi Penilaian Siswa">
+</p>
+
 ### Aplikasi Pengelolaan Data dan Penilaian Siswa Berbasis Web
 
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-blue)
